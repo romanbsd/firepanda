@@ -12,7 +12,7 @@ flate2 = "1"
 futures-util = { version = "0.3", features = ["sink"] }
 httpdate = "1"
 libc = "0.2.191"
-primp = "2.0.1"
+primp = "2.0.2"
 quick-xml = "0.42"
 scraper = "0.29.0"
 serde = { version = "1", features = ["derive"] }
